@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!catalogue.json
+!modules/
+!modules/Synthetiq-Anime-*.zip
+!web/
+!web/package.json
+!web/package-lock.json
+!web/server.mjs
+!web/public/
+!web/public/**
