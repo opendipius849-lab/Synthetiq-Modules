@@ -15,3 +15,8 @@ selected. Updates are always shown to the user before installation.
 - SHA-256 checksums
 
 Editable module source code is intentionally not published here.
+
+## Web player
+
+See [Kage](web/README.md) for the browser frontend that uses the packaged
+Synthetiq Anime module for catalogue lookup and HLS playback.
