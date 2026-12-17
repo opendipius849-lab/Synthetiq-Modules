@@ -84,6 +84,7 @@ const server = createServer(async (req,res) => {
   const u = new URL(req.url,'http://localhost');
   if(req.method !== 'GET') return json(res,405,{error:'Method not allowed'});
   res.setHeader('X-Content-Type-Options','nosniff');
+  if (u.pathname === "/healthz") return json(res,200,{status:"ok"});
   try {
     if (/^\/posters\/(solo|demon|frieren|chainsaw|titan|jujutsu)\.jpg$/.test(u.pathname)) {
       res.writeHead(200,{"content-type":"image/jpeg"}); return res.end(readFileSync(new URL("public"+u.pathname,import.meta.url)));

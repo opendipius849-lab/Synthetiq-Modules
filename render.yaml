@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: kage-anime
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    autoDeployTrigger: off
